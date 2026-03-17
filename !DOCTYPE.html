@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tienda Premium</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(135deg, #ff6f61, #ffcc70);
+      color: #333;
+    }
+    header {
+      text-align: center;
+      padding: 2rem;
+      color: white;
+    }
+    header h1 {
+      font-size: 3rem;
+      margin: 0;
+    }
+    .hero, .testimonios, .contacto {
+      background: white;
+      border-radius: 12px;
+      margin: 2rem auto;
+      max-width: 800px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+      padding: 2rem;
+    }
+    .hero {
+      text-align: center;
+    }
+    .hero img {
+      max-width: 300px;
+      border-radius: 12px;
+      margin-bottom: 1.5rem;
+    }
+    .hero h2 {
+      font-size: 2rem;
+      margin-bottom: 1rem;
+      color: #ff6f61;
+    }
+    .btn {
+      background: #ff6f61;
+      color: white;
+      padding: 1rem 2rem;
+      border: none;
+      border-radius: 8px;
+      font-size: 1.2rem;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+    .btn:hover {
+      background: #e85c50;
+    }
+    .testimonios h3, .contacto h3 {
+      color: #ff6f61;
+      margin-bottom: 1rem;
+    }
+    .testimonios p {
+      font-style: italic;
+      margin-bottom: 1rem;
+    }
+    form {
+      display: flex;
+      flex-direction: column;
+    }
+    form input, form textarea {
+      margin-bottom: 1rem;
+      padding: 0.8rem;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      font-size: 1rem;
+    }
+    form button {
+      background: #ff6f61;
+      color: white;
+      padding: 1rem;
+      border: none;
+      border-radius: 8px;
+      font-size: 1.2rem;
+      cursor: pointer;
+    }
+    form button:hover {
+      background: #e85c50;
+    }
+    footer {
+      text-align: center;
+      padding: 1rem;
+      background: #333;
+      color: white;
+      margin-top: 2rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>✨ Tienda Premium ✨</h1>
+    <p>El lugar donde tu producto brilla</p>
+  </header>
+
+  <section class="hero">
+    <img src="producto.jpg" alt="Producto estrella">
+    <h2>Producto Estrella</h2>
+    <p>Descubre la innovación y estilo que estabas esperando. Calidad garantizada y diseño único.</p>
+    <button class="btn">Comprar Ahora</button>
+  </section>
+
+  <section class="testimonios">
+    <h3>Lo que dicen nuestros clientes</h3>
+    <p>"Este producto cambió mi vida, lo recomiendo al 100%." – Ana G.</p>
+    <p>"Excelente calidad y servicio, volveré a comprar." – Carlos M.</p>
+    <p>"La mejor inversión que he hecho en mucho tiempo." – Laura P.</p>
+  </section>
+
+  <section class="contacto">
+    <h3>Contáctanos</h3>
+    <form>
+      <input type="text" placeholder="Tu nombre" required>
+      <input type="email" placeholder="Tu correo electrónico" required>
+      <textarea rows="4" placeholder="Tu mensaje" required></textarea>
+      <button type="submit">Enviar Mensaje</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>&copy; 2026 Tienda Premium. Todos los derechos reservados.</p>
+  </footer>
+</body>
+</html>
